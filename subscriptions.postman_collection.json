@@ -1,0 +1,445 @@
+{
+  "info": {
+    "_postman_id": "d0777173-98cf-43dd-9556-b2fb31481061",
+    "name": "subscriptions",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "10421094"
+  },
+  "item": [
+    {
+      "name": "merchant login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"admin@abc.com\",\r\n    \"password\": \"password123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/merchant/login",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "merchant",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "merchant list plans",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token_merchant}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/plans",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "plans"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "merchant View one plan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token_merchant}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/plans/1",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "merchant dashboard",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token_merchant}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/plans/1",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "merchant Update a plan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token_merchant}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"base_price\": 601,\r\n    \"included_units\": 1000,\r\n    \"overage_rate\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/plans/1",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "plans",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "customer login",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token_merchant}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"merchant_email\": \"admin@abc.com\",\r\n    \"customer_email\": \"john@example.com\",\r\n    \"password\": \"password123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/customer/login",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "customer",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get customer profile",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token_customer}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/customer/profile",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "customer",
+            "profile"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "merchant create plan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token_merchant}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Growth Plan\",\r\n    \"base_price\": 1000,\r\n    \"billing_cycle\": \"monthly\",\r\n    \"included_units\": 5000,\r\n    \"overage_rate\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/plans",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "plans"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "customer Discover available plans",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token_customer}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{host}}/api/customer/plans",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "customer",
+            "plans"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "John subscribes to Starter Plan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{mary_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"plan_id\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/customer/subscriptions",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "customer",
+            "subscriptions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "customer Submit usage",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{mary_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"subscription_id\": 2,\r\n    \"idempotency_key\": \"mary-api-request-0002\",\r\n    \"event_type\": \"api_request\",\r\n    \"quantity\": 400,\r\n    \"metadata\": {\r\n        \"source\": \"demo\",\r\n        \"endpoint\": \"/api/products\"\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/usage",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "usage"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "customer view particular",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token_customer}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/customer/plans/1",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "customer",
+            "plans",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

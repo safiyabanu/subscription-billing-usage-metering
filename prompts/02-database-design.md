@@ -1,7 +1,9 @@
-# 02 — Database design and migrations
+# Database Design
 
-Design a normalized, indexed MySQL schema for the multi-tenant subscription billing and usage-metering application.
+Based on the subscription metering requirements, review my planned database structure.
 
-Include merchants, customers, plans, subscriptions, subscription plan change history, raw usage events, daily usage aggregates, invoices, and invoice line items. Define columns, data types, foreign keys, unique constraints, and indexes. Enforce tenant boundaries and idempotency using a unique merchant/idempotency-key constraint.
+I need tables for merchants, customers, plans, subscriptions, usage records, and invoices.
 
-Explain how the design supports 50 lakh or more usage events, why dashboards should read daily aggregates instead of repeatedly scanning raw events, and what production partitioning or denormalization options could be used. Provide complete Laravel migration files and exact commands. Preserve existing data; do not recommend destructive migration commands without warning.
+Suggest appropriate columns, data types, foreign keys, indexes, and relationships. Consider multiple plans per merchant and multiple customers subscribing to different plans.
+
+Avoid unnecessary tables and explain important database design decisions.
